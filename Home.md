@@ -1,7 +1,7 @@
 # Welcome to the elec-circuit-docs wiki!
 ## github 使い方
 githubの概要は以下のページ参照  
-[github概要](https://note.com/mg_rry/n/n73deb23d0e74)
+[github概要](https://note.com/mg_rry/n/n73deb23d0e74)　　
 まあ要はサーバ上のデータをGitを使ってローカルにダウンロード(pull)したり  
 アップロード(push)して履歴を残す(commit),大人数でコード編集するためのツール。  　　   
 今回は簡単なページ作成だけなので別のブランチを作成することなく  
